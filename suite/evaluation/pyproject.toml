@@ -7,7 +7,7 @@ requires-python = ">=3.12,<3.13"
 license = { text = "MIT" }
 # 依存は platform の公開の package と、MCP を呼ぶ HTTP・入出力の検証だけ（製品の package は入れない。#3240）。
 dependencies = [
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "pydantic>=2.11",
   "production-ready-evaluation-scoring",
   # LLM による判定のモデルの API の呼び方（URL の規則・HTTP の失敗の分類）を 3 製品と共有する
